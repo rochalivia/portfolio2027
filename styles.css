@@ -38,7 +38,7 @@ a {
 }
 
 .header {
-    height: 100%px;
+    height: 100%;
     width: 100%;
     display: flex;
     flex-direction: row;
@@ -179,7 +179,7 @@ a {
     gap: 0rem;
     flex-direction: column;
 
-    padding: 3 rem;
+    padding: 3rem;
     border: 0%;
 }
 
