@@ -185,7 +185,6 @@ a {
 
 .hero {
     height: 100vh;
-    max-width: 100vw;
     width: 100vw;
     background: linear-gradient(to bottom, #f5f5f5 0%, #FFFFFF 100%);
 
@@ -219,7 +218,7 @@ a {
     top: 100px;
     left: 800px;
     width: auto;
-    height: 70%;
+    height: 60%;
     z-index: 0;
     transition: transform 0.3s ease;
     cursor: pointer;
@@ -230,7 +229,7 @@ a {
 .imageHero02 {
     position: absolute;
     top: 200px;
-    left: 890px;
+    left: 980px;
     width: auto;
     height: 60%;
     z-index: 1;
@@ -955,11 +954,6 @@ footer p {
 
     .linha01,
     .linha02 {
-        flex-direction: column;
-    }
-}
-
-    .linha01, .linha02 {
         flex-direction: column;
     }
 }
