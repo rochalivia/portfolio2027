@@ -38,7 +38,7 @@ a {
 }
 
 .header {
-    height: 100%;
+    height: 100%px;
     width: 100%;
     display: flex;
     flex-direction: row;
@@ -179,7 +179,7 @@ a {
     gap: 0rem;
     flex-direction: column;
 
-    padding: 3rem;
+    padding: 3 rem;
     border: 0%;
 }
 
@@ -768,6 +768,79 @@ footer p {
     font-size: 1rem;
     color: #161616;
     margin: 0;
+}
+
+@media (min-width: 1025px) {
+    body {
+        margin: 0;
+    }
+
+    .hero,
+    .contentHero,
+    .quebraGelo,
+    .sobreMim,
+    .projetos,
+    .CTA,
+    footer {
+        width: 100%;
+    }
+
+    .hero {
+        position: relative;
+        overflow: hidden;
+    }
+
+    .contentTextHero h2 {
+        font-size: clamp(3rem, 5vw, 5rem);
+    }
+
+    .imageHero01 {
+        left: auto;
+        right: 18%;
+        width: 22vw;
+        height: auto;
+    }
+
+    .imageHero02 {
+        left: auto;
+        right: 4%;
+        width: 22vw;
+        height: auto;
+    }
+
+    .header ul {
+        flex-wrap: wrap;
+        gap: clamp(1rem, 3vw, 3rem);
+        padding-right: 1rem;
+    }
+
+    .quebraGelo img {
+        width: 50%;
+        min-width: 0;
+    }
+
+    .sobreMim {
+        grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+    }
+
+    .imagemSobreMim {
+        width: 100%;
+        max-width: 400px;
+    }
+
+    .linha01,
+    .linha02 {
+        flex-wrap: wrap;
+        gap: 2rem;
+    }
+
+    .projetos {
+        grid-template-columns: minmax(0, 2fr) minmax(0, 4fr);
+    }
+
+    .projetosColuna02 {
+        flex-wrap: wrap;
+    }
 }
 
 @media (max-width: 1024px) {
